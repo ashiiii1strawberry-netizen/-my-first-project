@@ -1,117 +1,589 @@
 
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>جهان بی‌پایان | دنیای اخترفیزیک</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0a0a">
+<title>MUSE — Fashion & Culture</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: sans-serif;
-            background: #080d24;
-            color: #ffffff;
-            text-align: center;
-        }
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
-        header {
-            padding: 70px 20px;
-            background: linear-gradient(135deg, #171b46, #462b61);
-        }
+:root {
+  --black:#0a0a0a;
+  --white:#f5f5f3;
+  --silver:#bfc3c7;
+  --muted:#858585;
+  --line:#303030;
+}
 
-        header h1 {
-            font-size: 38px;
-            color: #ffc5df;
-        }
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
 
-        header p {
-            font-size: 18px;
-            color: #e4d8f5;
-        }
+html { scroll-behavior:smooth; }
 
-        nav {
-            background: #111735;
-            padding: 18px;
-        }
+body {
+  background:var(--black);
+  color:var(--white);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.6;
+}
 
-        nav a {
-            color: #ffc5df;
-            text-decoration: none;
-            margin: 12px;
-        }
+a {
+  color:inherit;
+  text-decoration:none;
+}
 
-        section {
-            padding: 35px 20px;
-        }
+button, select {
+  font:inherit;
+}
 
-        .card {
-            background: #171e3d;
-            border: 1px solid #49416e;
-            border-radius: 18px;
-            padding: 25px;
-            margin: 18px auto;
-            max-width: 650px;
-        }
+header {
+  padding:22px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid var(--line);
+}
 
-        .card h2 {
-            color: #ffc5df;
-        }
+.logo {
+  font-family:'Playfair Display',serif;
+  font-size:36px;
+  letter-spacing:7px;
+}
 
-        footer {
-            padding: 25px;
-            color: #bcb8d2;
-        }
-    </style>
+nav {
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+nav a {
+  font-size:11px;
+  letter-spacing:1.5px;
+  color:var(--silver);
+  transition:.3s;
+}
+
+nav a:hover { color:white; }
+
+.edition {
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+.hero {
+  min-height:570px;
+  padding:100px 8%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.35)),
+  url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1800')
+  center/cover;
+}
+
+.eyebrow {
+  color:var(--silver);
+  font-size:11px;
+  letter-spacing:4px;
+  margin-bottom:22px;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(48px,8vw,95px);
+  line-height:1.05;
+  max-width:750px;
+  font-weight:400;
+}
+
+.hero p {
+  margin-top:25px;
+  color:#d0d0d0;
+  max-width:470px;
+}
+
+.main-button {
+  display:inline-block;
+  margin-top:30px;
+  border:1px solid var(--silver);
+  padding:13px 25px;
+  width:fit-content;
+  font-size:11px;
+  letter-spacing:2px;
+  transition:.3s;
+}
+
+.main-button:hover {
+  background:var(--white);
+  color:var(--black);
+}
+
+section {
+  padding:85px 8%;
+}
+
+.section-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  margin-bottom:35px;
+  gap:20px;
+}
+
+.section-top h2 {
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  font-weight:400;
+}
+
+.section-top span {
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card { min-width:0; }
+
+.card img {
+  width:100%;
+  height:340px;
+  object-fit:cover;
+  filter:grayscale(30%);
+  transition:.4s;
+}
+
+.card:hover img {
+  filter:grayscale(0%);
+}
+
+.card small {
+  display:block;
+  color:var(--silver);
+  margin-top:17px;
+  letter-spacing:2px;
+  font-size:10px;
+}
+
+.card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:24px;
+  font-weight:400;
+  margin-top:8px;
+}
+
+.card p {
+  color:var(--muted);
+  font-size:13px;
+  margin-top:8px;
+}
+
+.dark-section {
+  background:#141414;
+}
+
+.tool-box {
+  border:1px solid #444;
+  padding:35px;
+  max-width:750px;
+}
+
+.tool-box h3 {
+  font-family:'Playfair Display',serif;
+  font-size:30px;
+  font-weight:400;
+  margin-bottom:10px;
+}
+
+.tool-box p {
+  color:var(--silver);
+  font-size:14px;
+  margin-bottom:25px;
+}
+
+.tool-box label {
+  display:block;
+  font-size:12px;
+  color:var(--silver);
+  margin:17px 0 7px;
+}
+
+select {
+  width:100%;
+  padding:13px;
+  background:#202020;
+  color:white;
+  border:1px solid #555;
+}
+
+.action-button {
+  margin-top:25px;
+  padding:13px 22px;
+  background:var(--white);
+  color:var(--black);
+  border:0;
+  cursor:pointer;
+  letter-spacing:1px;
+}
+
+#outfit-result {
+  display:none;
+  margin-top:25px;
+  border-top:1px solid #555;
+  padding-top:20px;
+}
+
+.color-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.color-item {
+  padding:25px 10px;
+  text-align:center;
+  border:1px solid #333;
+}
+
+.swatch {
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  margin:0 auto 12px;
+}
+
+.color-item p {
+  font-size:12px;
+  color:var(--silver);
+}
+
+.dictionary {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.word {
+  padding:22px;
+  border-bottom:1px solid var(--line);
+}
+
+.word h3 {
+  font-family:'Playfair Display',serif;
+  font-size:23px;
+  font-weight:400;
+}
+
+.word p {
+  color:var(--muted);
+  font-size:13px;
+  margin-top:5px;
+}
+
+.philosophy {
+  text-align:center;
+  padding:110px 12%;
+  background:#ededeb;
+  color:#111;
+}
+
+.philosophy h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(35px,6vw,65px);
+  font-weight:400;
+  line-height:1.2;
+}
+
+.philosophy p {
+  max-width:620px;
+  margin:25px auto 0;
+  color:#444;
+}
+
+footer {
+  padding:45px 8%;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+@media(max-width:750px) {
+  header {
+    flex-direction:column;
+    gap:18px;
+  }
+
+  nav {
+    justify-content:center;
+    gap:15px;
+  }
+
+  .hero {
+    min-height:490px;
+    padding:65px 7%;
+  }
+
+  .cards {
+    grid-template-columns:1fr;
+  }
+
+  .card img { height:380px; }
+
+  .section-top h2 { font-size:34px; }
+
+  .color-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .dictionary {
+    grid-template-columns:1fr;
+  }
+
+  section { padding:65px 7%; }
+
+  .tool-box { padding:23px; }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>جهان بی‌پایان</h1>
-        <p>سفری به اعماق کیهان و رازهای ناشناخته آن</p>
-    </header>
+<header>
+  <a class="logo" href="#">MUSE.</a>
 
-    <nav>
-        <a href="#about">درباره جهان</a>
-        <a href="#blackholes">سیاه‌چاله‌ها</a>
-        <a href="#stars">ستاره‌ها</a>
-    </nav>
+  <nav>
+    <a href="#stories">STORIES</a>
+    <a href="#trends">TRENDS</a>
+    <a href="#studio">STYLE STUDIO</a>
+    <a href="#library">LIBRARY</a>
+    <a href="#about">ABOUT</a>
+  </nav>
 
-    <section id="about">
-        <div class="card">
-            <h2>به دنیای اخترفیزیک خوش آمدید</h2>
-            <p>
-                اینجا جایی برای کشف رازهای جهان،
-                شناخت قوانین طبیعت و سفر در میان ستارگان است.
-            </p>
-        </div>
-    </section>
+  <span class="edition">ISSUE Nº 001</span>
+</header>
 
-    <section id="blackholes">
-        <div class="card">
-            <h2>سیاه‌چاله‌ها</h2>
-            <p>
-                سیاه‌چاله‌ها نواحی‌ای از فضا هستند
-                که گرانش بسیار شدیدی دارند؛
-                به‌طوری‌که حتی نور نیز نمی‌تواند از افق رویداد آن‌ها فرار کند.
-            </p>
-        </div>
-    </section>
+<main>
 
-    <section id="stars">
-        <div class="card">
-            <h2>ستاره‌ها</h2>
-            <p>
-                ستاره‌ها کره‌های عظیمی از گاز داغ هستند
-                که انرژی خود را از واکنش‌های همجوشی هسته‌ای به دست می‌آورند.
-            </p>
-        </div>
-    </section>
+<div class="hero">
+  <span class="eyebrow">FASHION · CULTURE · IDENTITY</span>
+  <h1>STYLE IS AN ART.<br>YOU ARE THE MUSE.</h1>
+  <p>
+    Discover fashion, explore your creativity and express
+    yourself without boundaries.
+  </p>
+  <a class="main-button" href="#stories">EXPLORE MUSE ↗</a>
+</div>
 
-    <footer>
-        ساخته شده با علاقه به علم و جهان ✨
-    </footer>
+<section id="stories">
+  <div class="section-top">
+    <h2>Editor's Selection</h2>
+    <span>01 — STORIES</span>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900" alt="Street fashion">
+      <small>FASHION CULTURE</small>
+      <h3>The Language of Style</h3>
+      <p>How clothing can communicate ideas, identity and creativity.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900" alt="Fashion collection">
+      <small>WARDROBE</small>
+      <h3>Less, But Better</h3>
+      <p>Discover the creative possibilities of a thoughtful wardrobe.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900" alt="Fashion editorial">
+      <small>EDITORIAL</small>
+      <h3>Beyond the Rules</h3>
+      <p>Personal style begins when you explore what feels like you.</p>
+    </article>
+  </div>
+</section>
+
+<section id="trends" class="dark-section">
+  <div class="section-top">
+    <h2>Fashion Trends</h2>
+    <span>02 — DISCOVER</span>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900" alt="Fashion editorial look">
+      <small>MINIMALISM</small>
+      <h3>Quiet Details</h3>
+      <p>Exploring simplicity, texture and thoughtful design.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900" alt="Street style">
+      <small>STREET STYLE</small>
+      <h3>Everyday Expression</h3>
+      <p>Everyday clothing as a space for personal creativity.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900" alt="Fashion outfits">
+      <small>INSPIRATION</small>
+      <h3>New Perspectives</h3>
+      <p>Different ideas, different styles, one shared world.</p>
+    </article>
+  </div>
+</section>
+
+<section id="studio">
+  <div class="section-top">
+    <h2>Style Studio</h2>
+    <span>03 — CREATE</span>
+  </div>
+
+  <div class="tool-box">
+    <h3>Build Your Outfit</h3>
+    <p>Mix different clothing ideas and create a combination that expresses your taste.</p>
+
+    <label for="top">Choose a top</label>
+    <select id="top">
+      <option>White shirt</option>
+      <option>Black blazer</option>
+      <option>Oversized sweater</option>
+      <option>Basic T-shirt</option>
+    </select>
+
+    <label for="bottom">Choose a bottom</label>
+    <select id="bottom">
+      <option>Black trousers</option>
+      <option>Blue jeans</option>
+      <option>Long skirt</option>
+      <option>Tailored trousers</option>
+    </select>
+
+    <label for="shoes">Choose footwear</label>
+    <select id="shoes">
+      <option>White sneakers</option>
+      <option>Black boots</option>
+      <option>Classic loafers</option>
+      <option>Simple flats</option>
+    </select>
+
+    <button class="action-button" onclick="createOutfit()">CREATE MY LOOK</button>
+
+    <div id="outfit-result" aria-live="polite">
+      <h3>Your Style Combination</h3>
+      <p id="outfit-text"></p>
+    </div>
+  </div>
+</section>
+
+<section id="library" class="dark-section">
+  <div class="section-top">
+    <h2>Colors & Textures</h2>
+    <span>04 — EXPLORE</span>
+  </div>
+
+  <div class="color-grid">
+    <div class="color-item">
+      <div class="swatch" style="background:#111"></div>
+      <p>Midnight Black</p>
+    </div>
+
+    <div class="color-item">
+      <div class="swatch" style="background:#f5f5f3"></div>
+      <p>Ivory White</p>
+    </div>
+
+    <div class="color-item">
+      <div class="swatch" style="background:#bfc3c7"></div>
+      <p>Silver Grey</p>
+    </div>
+
+    <div class="color-item">
+      <div class="swatch" style="background:#9b887b"></div>
+      <p>Warm Taupe</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-top">
+    <h2>Fashion Dictionary</h2>
+    <span>05 — LEARN</span>
+  </div>
+
+  <div class="dictionary">
+    <div class="word">
+      <h3>Silhouette</h3>
+      <p>The overall outline or shape of a garment.</p>
+    </div>
+
+    <div class="word">
+      <h3>Haute Couture</h3>
+      <p>High-end, custom-made fashion created with exceptional craftsmanship.</p>
+    </div>
+
+    <div class="word">
+      <h3>Monochrome</h3>
+      <p>A look built around one color or different shades of it.</p>
+    </div>
+
+    <div class="word">
+      <h3>Capsule Wardrobe</h3>
+      <p>A thoughtfully selected collection of versatile clothing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="philosophy">
+  <span class="eyebrow">THE MUSE PHILOSOPHY</span>
+  <h2>Fashion is an expression, not a judgment.</h2>
+  <p>
+    We believe style belongs to everyone.
+    There is no single definition of beauty and no reason
+    to judge someone for the way they look or dress.
+    Respect differences. Celebrate creativity.
+    Be your own inspiration.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <a class="logo" href="#">MUSE.</a>
+  <span>FASHION · CULTURE · CREATIVITY</span>
+  <span>© 2026 MUSE DIGITAL MAGAZINE</span>
+</footer>
+
+<script>
+function createOutfit() {
+  const top = document.getElementById('top').value;
+  const bottom = document.getElementById('bottom').value;
+  const shoes = document.getElementById('shoes').value;
+
+  document.getElementById('outfit-text').textContent =
+    top + ' + ' + bottom + ' + ' + shoes;
+
+  document.getElementById('outfit-result').style.display = 'block';
+}
+</script>
 
 </body>
 </html>
