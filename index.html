@@ -1,32 +1,117 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <title>اولین سایت من</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جهان بی‌پایان | دنیای اخترفیزیک</title>
 
     <style>
         body {
-            background-color: #FCE4EC;
-            color: #AD6480;
+            margin: 0;
             font-family: sans-serif;
+            background: #080d24;
+            color: #ffffff;
             text-align: center;
-            padding: 80px 20px;
         }
 
-        h1 {
-            background-color: #F8BBD0;
+        header {
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #171b46, #462b61);
+        }
+
+        header h1 {
+            font-size: 38px;
+            color: #ffc5df;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #e4d8f5;
+        }
+
+        nav {
+            background: #111735;
+            padding: 18px;
+        }
+
+        nav a {
+            color: #ffc5df;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        section {
+            padding: 35px 20px;
+        }
+
+        .card {
+            background: #171e3d;
+            border: 1px solid #49416e;
+            border-radius: 18px;
             padding: 25px;
-            border-radius: 20px;
+            margin: 18px auto;
+            max-width: 650px;
         }
 
-        p {
-            font-size: 20px;
+        .card h2 {
+            color: #ffc5df;
+        }
+
+        footer {
+            padding: 25px;
+            color: #bcb8d2;
         }
     </style>
 </head>
 
 <body>
-    <h1>سلام! به سایت من خوش آمدید</h1>
-    <p>این اولین تجربه من در دنیای برنامه‌نویسی است.</p>
+
+    <header>
+        <h1>جهان بی‌پایان</h1>
+        <p>سفری به اعماق کیهان و رازهای ناشناخته آن</p>
+    </header>
+
+    <nav>
+        <a href="#about">درباره جهان</a>
+        <a href="#blackholes">سیاه‌چاله‌ها</a>
+        <a href="#stars">ستاره‌ها</a>
+    </nav>
+
+    <section id="about">
+        <div class="card">
+            <h2>به دنیای اخترفیزیک خوش آمدید</h2>
+            <p>
+                اینجا جایی برای کشف رازهای جهان،
+                شناخت قوانین طبیعت و سفر در میان ستارگان است.
+            </p>
+        </div>
+    </section>
+
+    <section id="blackholes">
+        <div class="card">
+            <h2>سیاه‌چاله‌ها</h2>
+            <p>
+                سیاه‌چاله‌ها نواحی‌ای از فضا هستند
+                که گرانش بسیار شدیدی دارند؛
+                به‌طوری‌که حتی نور نیز نمی‌تواند از افق رویداد آن‌ها فرار کند.
+            </p>
+        </div>
+    </section>
+
+    <section id="stars">
+        <div class="card">
+            <h2>ستاره‌ها</h2>
+            <p>
+                ستاره‌ها کره‌های عظیمی از گاز داغ هستند
+                که انرژی خود را از واکنش‌های همجوشی هسته‌ای به دست می‌آورند.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        ساخته شده با علاقه به علم و جهان ✨
+    </footer>
+
 </body>
 </html>
